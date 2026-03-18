@@ -1,5 +1,9 @@
+import { Suspense } from "react"
 import Navbar from "./component/NavBar/Navbar"
+import Pricing from "./component/NavBar/Pricing/Pricing"
 
+
+const pricingPromise = fetch('pricing.json').then(res => res.json())
 function App() {
 
 
@@ -8,6 +12,11 @@ function App() {
       <header>
         <Navbar></Navbar>
       </header>
+      <main>
+        <Suspense fallback={<p>Loading...</p>}>
+          <Pricing pricingPromise={pricingPromise}></Pricing>
+        </Suspense>
+      </main>
     </>
   )
 }

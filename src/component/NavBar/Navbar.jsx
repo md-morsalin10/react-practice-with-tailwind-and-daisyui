@@ -37,7 +37,7 @@ const navLinks = [
 const Navbar = () => {
    const [open, setOpen] = useState(false)
 
-   const listLinks = navLinks.map(links => <Links links={links}></Links>)
+   const listLinks = navLinks.map(links => <Links key={links.id} links={links}></Links>)
 
     return (
         <div className='flex justify-between items-center bg-slate-950 p-6 mx-4'>

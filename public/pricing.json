@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "plan": "Basic",
+    "price": 5,
+    "billing": "month",
+    "features": [
+      "1 User",
+      "5GB Storage",
+      "Email Support",
+      "Basic Analytics",
+      "Community Access",
+      "Limited Updates"
+    ]
+  },
+  {
+    "id": 2,
+    "plan": "Standard",
+    "price": 15,
+    "billing": "month",
+    "features": [
+      "5 Users",
+      "50GB Storage",
+      "Priority Support",
+      "Advanced Analytics",
+      "Custom Domains",
+      "API Access",
+      "Regular Updates"
+    ]
+  },
+  {
+    "id": 3,
+    "plan": "Premium",
+    "price": 30,
+    "billing": "month",
+    "features": [
+      "Unlimited Users",
+      "200GB Storage",
+      "24/7 Support",
+      "Full Analytics",
+      "Custom Integrations",
+      "Dedicated Manager",
+      "Unlimited Updates"
+    ]
+  }
+]
