@@ -13,7 +13,7 @@ function App() {
         <Navbar></Navbar>
       </header>
       <main>
-        <Suspense fallback={<p>Loading...</p>}>
+        <Suspense  fallback={<p className="text-center mt-3 text-primary"><span className="loading loading-bars loading-xl"></span></p>}>
           <Pricing pricingPromise={pricingPromise}></Pricing>
         </Suspense>
       </main>
